@@ -1,0 +1,54 @@
+# ---- OS-level junk ----
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+Icon?
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ---- Editors / IDE ----
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+*.swm
+*~
+.phpstorm.meta.php
+
+# ---- PHP / Composer ----
+/vendor/
+composer.phar
+# Keep lockfile for reproducible builds
+# (do NOT ignore composer.lock)
+
+# ---- Env & local config ----
+.env
+.env.*
+!.env.example
+.env.local
+.env.*.local
+.envrc
+
+# ---- Logs & cache ----
+*.log
+*.cache
+.cache/
+tmp/
+cache/
+coverage/
+
+# ---- Node (if used later) ----
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ---- PHPUnit (if used later) ----
+.phpunit.result.cache
+phpunit.xml
+phpunit.xml.dist
